@@ -1,0 +1,89 @@
+:root {
+    --tk-primary: #123B72;
+    --tk-secondary: #2563EB;
+    --tk-accent: #F59E0B;
+    --tk-bg: #F1F5F9;
+    --tk-text: #0F172A;
+    --tk-muted: #64748B;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--tk-bg);
+    color: var(--tk-text);
+}
+
+.tk-navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.tk-brand-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--tk-primary), var(--tk-secondary));
+    color: #FFFFFF;
+}
+
+.tk-hero {
+    background: linear-gradient(135deg, var(--tk-primary) 0%, #1D4ED8 65%, var(--tk-secondary) 100%);
+    color: #FFFFFF;
+}
+
+.btn-tk-primary {
+    background-color: var(--tk-primary);
+    border-color: var(--tk-primary);
+    color: #FFFFFF;
+}
+
+.btn-tk-primary:hover {
+    background-color: #0D2D58;
+    border-color: #0D2D58;
+    color: #FFFFFF;
+}
+
+.btn-tk-accent {
+    background-color: var(--tk-accent);
+    border-color: var(--tk-accent);
+    color: #0F172A;
+    font-weight: 600;
+}
+
+.tk-event-card {
+    border: 0;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tk-event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -8px rgba(18, 59, 114, 0.18) !important;
+}
+
+.tk-sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    background-color: var(--tk-primary);
+}
+
+.tk-sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    border-radius: 0.6rem;
+    font-size: 0.92rem;
+}
+
+.tk-sidebar .nav-link:hover,
+.tk-sidebar .nav-link.active {
+    background-color: var(--tk-secondary);
+    color: #FFFFFF;
+}
+
+.tk-ticket-card {
+    border-left: 6px solid var(--tk-primary);
+    border-radius: 1rem;
+}
