@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#123B72"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="680" cy="80" r="140" fill="#F59E0B" fill-opacity="0.16"/>
+  <circle cx="120" cy="390" r="180" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="290" y="135" width="220" height="120" rx="18" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="290" cy="195" r="14" fill="#123B72"/>
+  <circle cx="510" cy="195" r="14" fill="#2563EB"/>
+  <text x="400" y="190" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">TIKETIN</text>
+  <text x="400" y="220" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FDE68A">ONLINE TICKET BOOKING</text>
+  <text x="400" y="310" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#E2E8F0">E-Ticket • QR Check-In • Instant Booking</text>
+</svg>
